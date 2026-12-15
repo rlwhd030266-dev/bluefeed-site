@@ -1,0 +1,7 @@
+User-agent: *
+Allow: /
+Disallow: /team/
+Disallow: /api/
+Disallow: /login
+
+Sitemap: https://www.blueseafeed.com/sitemap.xml
