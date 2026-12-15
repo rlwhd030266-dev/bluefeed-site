@@ -1,0 +1,22 @@
+<!doctype html><html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>견적 문의 | BLUEFEED</title><meta name="description" content="BLUEFEED 견적 문의">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/static/site.css"></head><body>
+<header class="hd"><div class="w hd-in"><a class="logo" href="/" aria-label="BLUEFEED 홈">BLUEFEED<small>AQUACULTURE FEED &amp; NUTRITION</small></a>
+<button class="mb" aria-label="메뉴" aria-expanded="false" onclick="var n=document.getElementById('nv');var o=n.classList.toggle('open');this.setAttribute('aria-expanded',o)">메뉴</button>
+<nav id="nv"><a href="/species/">공급 어종</a><a href="/specs/">사양</a><a href="/terms/">공급 조건</a><a href="/process/">진행 절차</a><a href="/contact/" aria-current="page">견적 문의</a><a class="login" href="/login">직원 로그인</a></nav></div></header>
+<main><section class="ph"><div class="w"><h1>견적 문의</h1><p>어종을 알려 주시면 확보 가능 여부와 견적을 안내드립니다.</p></div></section><section class="sec"><div class="w two"><form id="f" class="fm" novalidate>
+<label>회사명<input id="co" required maxlength="100" autocomplete="organization"></label>
+<label>담당자·연락처<input id="ct" required maxlength="100" placeholder="홍길동 010-0000-0000" autocomplete="tel"></label>
+<label>필요 어종<input id="sp" maxlength="300" placeholder="예: 정어리, 잡어"></label>
+<label>희망 물량<input id="qty" maxlength="100" placeholder="예: 25톤 1컨테이너"></label>
+<label>희망 인도 시기<input id="when" maxlength="100" placeholder="예: 2027년 2월"></label>
+<label>요청 사항<textarea id="msg" rows="5" maxlength="2000"></textarea></label>
+<input id="website" tabindex="-1" autocomplete="off" aria-hidden="true" style="position:absolute;left:-9999px">
+<button class="btn" id="sb" type="submit">견적 문의 보내기</button><p id="fmsg" role="status"></p></form>
+<aside class="box"><h2 class="h s">사무실</h2><address>대구 와룡로 15길 3층</address><p><a href="https://map.naver.com/p/search/대구%20와룡로%2015길%203층" target="_blank" rel="noopener">네이버 지도에서 보기</a></p></aside></div></section></main>
+<footer class="ft"><div class="w ft-in"><div><div class="logo sm">BLUEFEED</div><p>인도네시아 현지 직수입 냉동 수산물</p></div>
+<address><b>사무실</b><br>대구 와룡로 15길 3층<br><a href="https://map.naver.com/p/search/대구%20와룡로%2015길%203층" target="_blank" rel="noopener">네이버 지도에서 보기</a></address>
+<div class="fl"><a href="/species/">공급 어종</a><a href="/specs/">사양</a><a href="/terms/">공급 조건</a><a href="/process/">진행 절차</a><a href="/contact/">견적 문의</a></div></div>
+<div class="w cp">© BLUEFEED</div></footer><script src="/static/site.js"></script></body></html>

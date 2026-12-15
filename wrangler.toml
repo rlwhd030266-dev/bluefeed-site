@@ -1,0 +1,25 @@
+name = "bluefeed"                 # Cloudflare 대시보드의 기존 Worker 이름과 반드시 동일하게
+main = "src/index.js"
+compatibility_date = "2025-01-01" # 기존 대시보드 값이 있으면 그 값으로
+
+[assets]
+directory = "./public"
+binding = "ASSETS"
+run_worker_first = true           # 필수: /team/ 로그인 검사가 Worker에서 먼저 실행되도록
+
+[vars]
+ADMIN_EMAILS = "guswhd0815@naver.com"
+LEDGER_STAFF = "true"
+SETUP_CODE = "여기에-임시-설정코드"   # 초기 설정 끝났으면 실제 값 커밋 금지
+# 문의 메일 사용 중이면 대시보드 값을 그대로 옮기세요 (누락하면 배포 시 삭제됨)
+# INQUIRY_TO = "받는주소@example.com"
+# INQUIRY_FROM = "보내는주소@도메인"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "bluefeed-db"
+database_id = "여기에-D1-데이터베이스-ID"   # 대시보드 > D1 > bluefeed-db 에서 복사
+
+# 문의 메일 발송 바인딩을 쓰고 있으면 주석 해제
+# [[send_email]]
+# name = "EMAIL"
